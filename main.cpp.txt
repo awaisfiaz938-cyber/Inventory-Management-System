@@ -1,0 +1,52 @@
+/*
+Project Name: Inventory Management System
+Developed By: Muhammad Owais
+Semester: 3rd
+Subject: OOP Lab
+University: KFUEIT
+
+Signature: Muhammad Owais
+*/
+
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+void setColor(int color) {
+    SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), color);
+}
+
+void welcomeScreen() {
+    system("cls");
+
+    setColor(11);
+    cout << "\n";
+    cout << "====================================================\n";
+    cout << "                                                    \n";
+    cout << "          INVENTORY MANAGEMENT SYSTEM              \n";
+    cout << "                                                    \n";
+    cout << "====================================================\n";
+
+    setColor(7);
+    cout << "\n";
+    cout << "           OOP LAB PROJECT - 3RD SEMESTER           \n";
+    cout << "\n";
+    cout << "           Developed By:                             \n";
+    cout << "           Muhammad Owais & Ali Hamza                \n";
+    cout << "\n";
+
+    setColor(10);
+    cout << "           System Starting Successfully...          \n";
+
+    setColor(7);
+    cout << "\n====================================================\n";
+}
+
+int main() {
+    welcomeScreen();
+
+    cout << "\nPress Enter to continue...";
+    cin.get();
+
+    return 0;
+}

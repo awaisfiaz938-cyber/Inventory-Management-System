@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1796482520 source:c:\users\pak\desktop\inventorymanagementsystem\main.cpp
+	<windows.h>
+	<commctrl.h>
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<iomanip>
+	<sstream>
+	<ctime>
+	<cctype>
+	<cstdlib>
+
